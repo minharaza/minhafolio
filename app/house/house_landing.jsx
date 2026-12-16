@@ -201,12 +201,19 @@ export default function HousePage() {
             <h2 id="ai-disclaimer-title">AI Usage</h2>
             <div className="ai-disclaimer-copy">
               <p id="ai-disclaimer-copy">
-               As someone who is passionate about the human centered, and human made art. I found that I relied on myself
-               for drawing components digitally by hand for all of my projects. No AI was used in the planning or creation of this project.
+               As someone who is passionate about the human centered, and human made art, I found that I relied on myself
+               for drawing components digitally by hand for all of my projects. No AI was used in the process planning of this project.
                Even in brainstorming sessions AI was not used within the development of my ideas. 
-               It was also not used in any part of the writing used in my projects.
+               <br/><br/>
+               Github Copilot AI was used as a tool to proofread spelling mistakes, it was not used to restructure or rewrite any sentences.
                <br/><br/>
                Copilot AI was used as a tool to debug my code, and was only used in a software engineering capacity.
+               <br/><br/>
+               AI was not used in any drawings, or planning any layout of this process. It was mainly used as a tool in expidieting
+               my work in a coding capacity, rather than for any creative thinking.
+
+               <br/><br/>
+               AI can be a helpful work tool, but should not supplement every aspect of the creative process.
               </p>
             </div>
           </section>
